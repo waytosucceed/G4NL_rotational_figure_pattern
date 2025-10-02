@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which figure will come next in the following pattern?<br><img width='75%' src='./question/1.png'>",
+    "options": ["13.png", "14.png", "15.png", "16.png"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which figure will come next in the following pattern?<br><img width='75%' src='./question/2.png'>",
+    "options": ["17.png", "18.png", "19.png", "20.png"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which figure will come next in the following pattern?<br><img width='75%' src='./question/3.png'>",
+    "options": ["21.png", "22.png"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which figure will come next in the following pattern?<br><img width='75%' src='./question/4.png'>",
+    "options": ["23.png", "24.png", "25.png", "26.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5",
+    "question": "State true or false to the following statement:<br>Clockwise means turning to the right.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "State true or false to the following statement:<br>A half turn is 90°.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which type of rotational pattern is shown below?<br><img width='75%' src='./question/5.png'>",
+    "options": ["Clockwise", "Anticlockwise", "Flipping", "None"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which type of rotational pattern is shown below?<br><img width='75%' src='./question/6.png'>",
+    "options": ["Clockwise", "Anticlockwise", "Flipping", "None"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which type of rotational pattern is shown below?<br><img width='75%' src='./question/7.png'>",
+    "options": ["Clockwise", "Anticlockwise", "Flipping", "None"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Which type of rotational pattern is shown below?<br><img width='75%' src='./question/8.png'>",
+    "options": ["Clockwise", "Anticlockwise", "Half turn", "None"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "On the basis of the following pattern whose statement is right?<br><img width='55%' src='./question/9.png'><br>Chloe is saying that the pattern’s rule is 180° rotation.<br>And Isabella is saying that the rule is 90° rotation.",
+    "options": ["Chloe", "Isabella", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "On the basis of the following pattern whose statement is right?<br><img width='55%' src='./question/10.png'><br>Liam is saying that the pattern’s rule is 90° clockwise.<br>And Thomas is saying that the rule is 90° anticlockwise.",
+    "options": ["Liam", "Thomas", "Both", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "On the basis of the following pattern whose statement is right?<br><img width='55%' src='./question/11.png'><br>Cooper is saying that the pattern’s rule is 90° clockwise.<br>And Patrick is saying that the rule is left-right flip.",
+    "options": ["Cooper", "Patrick", "Both", "Neither"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "On the basis of the following pattern whose statement is right?<br><img width='55%' src='./question/12.png'><br>Harry is saying that the pattern’s rule is flip left-right.<br>And Edward is saying that the rule is 90° anticlockwise.",
+    "options": ["Harry", "Edward", "Both", "Neither"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "On the basis of the following pattern whose statement is right?<br><img width='55%' src='./question/13.png'><br>Olivia is saying that the pattern’s rule is 90° clockwise.<br>And Mia is saying that the rule is 90° anticlockwise.",
+    "options": ["Olivia", "Mia", "Both", "Neither"],
+    "correct": 1
+  }
+]
